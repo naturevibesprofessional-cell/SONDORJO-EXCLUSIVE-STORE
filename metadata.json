@@ -1,0 +1,6 @@
+{
+  "name": "SONDORJO EXCLUSIVE STORE",
+  "description": "Curated beauty, skincare, makeup, haircare, fragrance, and grooming storefront with shade try-on, combo builder, persistent bag, wishlist, reviews, and order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

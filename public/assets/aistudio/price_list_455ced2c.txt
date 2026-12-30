@@ -1,0 +1,28 @@
+====================================================================
+BRAND: RAS Luxury Oils — PRODUCT PRICE LIST (INR ₹)
+====================================================================
+
+1. Ras Luxury Oils 24k Gold Radiance Elixir Face Se
+   Image File : 01_ras_luxury_oils_24k_gold_radiance_elixir_face_se.jpg
+   Est. Price : ₹448  (Range: ₹448)
+   Reference  : Brand retail range (https://rasluxuryoils.in/collections/all)
+
+2. Ras Luxury Oils 24k Gold Radiance Face Elixir Se
+   Image File : 02_ras_luxury_oils_24k_gold_radiance_face_elixir_se.jpg
+   Est. Price : ₹2990  (Range: ₹100 - ₹2990)
+   Reference  : Matched product listing (https://rasluxuryoils.in/collections/all)
+
+3. Buy Ras Luxury Oils Revival Rejuvenating Night F
+   Image File : 03_buy_ras_luxury_oils_revival_rejuvenating_night_f.webp
+   Est. Price : ₹2550  (Range: ₹1124 - ₹2990)
+   Reference  : Matched product listing (https://www.flipkart.com/ras-luxury-oils-revival-rejuvenating-night-face-elixir-wash/p/itmeb4df4a09a439)
+
+4. Ras Luxury Oils Revival Kumkumadi Night Face Eli
+   Image File : 04_ras_luxury_oils_revival_kumkumadi_night_face_eli.jpg
+   Est. Price : ₹448  (Range: ₹448)
+   Reference  : Brand retail range (https://rasluxuryoils.in/collections/all)
+
+5. Ras Luxury Oils Luminous Skin Clearing Face Elix
+   Image File : 05_ras_luxury_oils_luminous_skin_clearing_face_elix.webp
+   Est. Price : ₹448  (Range: ₹448)
+   Reference  : Brand retail range (https://rasluxuryoils.in/collections/all)

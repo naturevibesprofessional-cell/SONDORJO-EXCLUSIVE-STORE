@@ -1,0 +1,28 @@
+====================================================================
+BRAND: Emami — PRODUCT PRICE LIST (INR ₹)
+====================================================================
+
+1. Emami Fair And Handsome Radiance Cream 100g Boroplus A
+   Image File : 01_fair_and_handsome_radiance_cream_100g_boroplus_a.jpg
+   Est. Price : ₹216  (Range: ₹216)
+   Reference  : Matched product listing (https://www.flipkart.com/emami-fairness-cream-30g-fair-handsome-men/p/itmb22318ea5f547)
+
+2. Emami Boro Plus Antiseptic Cream 80ml Pack Of 2
+   Image File : 02_emami_boro_plus_antiseptic_cream_80ml_pack_of_2_.jpg
+   Est. Price : ₹195  (Range: ₹162 - ₹250)
+   Reference  : Matched product listing (https://www.flipkart.com/emami-boro-plus-80ml/p/itmc66b5fd3e226d?pid=MSCFX2JAJTP2D5EH&marketplace=FLIPKART)
+
+3. Emami S Fair And Handsome Pptx
+   Image File : 03_emami_s_fair_and_handsome_pptx.webp
+   Est. Price : Check Online  (Range: N/A)
+   Reference  : Price not listed in snippet
+
+4. Overview Emami
+   Image File : 04_overview_emami.png
+   Est. Price : ₹519  (Range: ₹330 - ₹748)
+   Reference  : Matched product listing (https://www.emamiltd.in/investors/overview/)
+
+5. Emami Success Story Explained Boroplus Navratna
+   Image File : 05_emami_success_story_explained_boroplus_navratna_.jpg
+   Est. Price : ₹600  (Range: ₹600)
+   Reference  : Matched product listing (https://en.wikipedia.org/wiki/Emami)

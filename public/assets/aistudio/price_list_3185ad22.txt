@@ -1,0 +1,28 @@
+====================================================================
+BRAND: Mars Cosmetics — PRODUCT PRICE LIST (INR ₹)
+====================================================================
+
+1. Mars Cosmetics Buy Mars Creamy Matte Long Stay Lipstick Mars Co
+   Image File : 01_buy_mars_creamy_matte_long_stay_lipstick_mars_co.jpg
+   Est. Price : ₹199  (Range: ₹199)
+   Reference  : Matched product listing (https://marscosmetics.in/)
+
+2. Mars Cosmetics Mars Eyeshadow Lipstick Combo
+   Image File : 02_mars_eyeshadow_lipstick_combo.webp
+   Est. Price : ₹1235  (Range: ₹499 - ₹1235)
+   Reference  : Brand retail range (https://marscosmetics.in/collections/all)
+
+3. Popstar Liquid Mousse Lipstick Mars Cosmetics
+   Image File : 03_popstar_liquid_mousse_lipstick_mars_cosmetics.jpg
+   Est. Price : ₹1235  (Range: ₹499 - ₹1235)
+   Reference  : Brand retail range (https://marscosmetics.in/collections/all)
+
+4. Mars Cosmetics Buy Mars Plush Velvet Lipstick Collection Mars C
+   Image File : 04_buy_mars_plush_velvet_lipstick_collection_mars_c.jpg
+   Est. Price : ₹214  (Range: ₹199 - ₹214)
+   Reference  : Matched product listing (https://marscosmetics.in/products/plush-velvet-lipstick)
+
+5. Mars Cosmetics Mars Makeup Kit Women 25 Shades Eyeshadow Pa
+   Image File : 05_mars_makeup_kit_for_women_25_shades_eyeshadow_pa.jpg
+   Est. Price : ₹573  (Range: ₹572 - ₹778)
+   Reference  : Matched product listing (https://marscosmetics.in/collections/shop-our-sets)

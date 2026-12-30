@@ -1,0 +1,28 @@
+====================================================================
+BRAND: Livon — PRODUCT PRICE LIST (INR ₹)
+====================================================================
+
+1. Livon Hair Serum 50ml Bagallery
+   Image File : 01_livon_hair_serum_50ml_bagallery.jpg
+   Est. Price : ₹153  (Range: ₹150 - ₹153)
+   Reference  : Matched product listing (https://bagallery.com/products/livon-hair-serum-50ml)
+
+2. Livon Hair Serum 20ml Uses Side Effects Co
+   Image File : 02_livon_hair_serum_20ml_price_uses_side_effects_co.webp
+   Est. Price : ₹108  (Range: ₹50 - ₹700)
+   Reference  : Brand retail range (https://www.amazon.in/stores/LivonHairSerum/page/EE61C045-7015-4933-AD7B-95DFAE746DD9)
+
+3. Livon Super Styler Hair Serum 100 Ml Uses
+   Image File : 03_livon_super_styler_hair_serum_100_ml_price_uses_.webp
+   Est. Price : ₹375  (Range: ₹363 - ₹2149)
+   Reference  : Matched product listing (https://www.amazon.in/stores/LivonHairSerum/page/EE61C045-7015-4933-AD7B-95DFAE746DD9)
+
+4. Livon Hair Serum 20 Ml Plastic Bottle 13 In S
+   Image File : 04_livon_hair_serum_20_ml_plastic_bottle_at_13_in_s.webp
+   Est. Price : ₹108  (Range: ₹50 - ₹700)
+   Reference  : Brand retail range (https://www.amazon.in/stores/LivonHairSerum/page/EE61C045-7015-4933-AD7B-95DFAE746DD9)
+
+5. Livon Super Styler Hair Serum 100 Ml Uses
+   Image File : 05_livon_super_styler_hair_serum_100_ml_price_uses_.webp
+   Est. Price : ₹2149  (Range: ₹2149)
+   Reference  : Matched product listing (https://www.amazon.in/stores/LivonHairSerum/page/EE61C045-7015-4933-AD7B-95DFAE746DD9)

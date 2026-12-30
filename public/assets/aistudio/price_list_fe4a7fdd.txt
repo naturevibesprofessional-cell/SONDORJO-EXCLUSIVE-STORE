@@ -1,0 +1,28 @@
+====================================================================
+BRAND: Himalaya — PRODUCT PRICE LIST (INR ₹)
+====================================================================
+
+1. Himalaya Herbals Face Wash Neem Aloevera Natural
+   Image File : 01_himalaya_herbals_face_wash_neem_aloevera_natural.jpg
+   Est. Price : ₹720  (Range: ₹650 - ₹720)
+   Reference  : Matched product listing (https://www.amazon.in/Himalaya-Herbals-Gentle-Exfoliating-Daily/dp/B00G6MTAO8)
+
+2. Himalaya Herbals Clear Complexion Brightening Fa
+   Image File : 02_himalaya_herbals_clear_complexion_brightening_fa.jpg
+   Est. Price : ₹400  (Range: ₹169 - ₹400)
+   Reference  : Matched product listing (https://www.amazon.in/Himalaya-Herbals-Clear-Complexion-Whitening/dp/B018XNBXBA)
+
+3. Himalaya Herbals Purifying Neem Face Wash Gel Na
+   Image File : 03_himalaya_herbals_purifying_neem_face_wash_gel_na.jpg
+   Est. Price : ₹930  (Range: ₹930)
+   Reference  : Brand retail range (https://himalayawellness.in/)
+
+4. Himalaya Herbals Moisturizing Aloe Vera Face Was
+   Image File : 04_himalaya_herbals_moisturizing_aloe_vera_face_was.jpg
+   Est. Price : ₹378  (Range: ₹378)
+   Reference  : Matched product listing (https://www.amazon.in/Himalaya-Herbals-Moisturizing-Aloe-100ml/dp/B0044NAEZU)
+
+5. Best Himalaya Herbals Purifying Neem Face Wash 1
+   Image File : 05_best_himalaya_herbals_purifying_neem_face_wash_1.webp
+   Est. Price : ₹60  (Range: ₹60)
+   Reference  : Matched product listing (https://www.1mg.com/otc/himalaya-herbals-purifying-neem-face-wash-for-acne-pimple-relief-paraben-and-soap-free-face-care-product-turmeric-otc370059)

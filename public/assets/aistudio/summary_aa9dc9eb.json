@@ -1,0 +1,325 @@
+{
+  "total_brands": 53,
+  "total_images": 265,
+  "output_root": "D:\\AI\\Brand_Product_Images",
+  "brands": [
+    {
+      "brand": "Lakmé",
+      "folder": "D:\\AI\\Brand_Product_Images\\Lakmé",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Lotus Herbals",
+      "folder": "D:\\AI\\Brand_Product_Images\\Lotus Herbals",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Mamaearth",
+      "folder": "D:\\AI\\Brand_Product_Images\\Mamaearth",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Himalaya",
+      "folder": "D:\\AI\\Brand_Product_Images\\Himalaya",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Dabur",
+      "folder": "D:\\AI\\Brand_Product_Images\\Dabur",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Joy",
+      "folder": "D:\\AI\\Brand_Product_Images\\Joy",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Emami",
+      "folder": "D:\\AI\\Brand_Product_Images\\Emami",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Boroplus",
+      "folder": "D:\\AI\\Brand_Product_Images\\Boroplus",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Patanjali",
+      "folder": "D:\\AI\\Brand_Product_Images\\Patanjali",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Jovees",
+      "folder": "D:\\AI\\Brand_Product_Images\\Jovees",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Good Vibes",
+      "folder": "D:\\AI\\Brand_Product_Images\\Good Vibes",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Plum",
+      "folder": "D:\\AI\\Brand_Product_Images\\Plum",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Sugar Cosmetics",
+      "folder": "D:\\AI\\Brand_Product_Images\\Sugar Cosmetics",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Blue Heaven",
+      "folder": "D:\\AI\\Brand_Product_Images\\Blue Heaven",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Elle 18",
+      "folder": "D:\\AI\\Brand_Product_Images\\Elle 18",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Swiss Beauty",
+      "folder": "D:\\AI\\Brand_Product_Images\\Swiss Beauty",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Insight Cosmetics",
+      "folder": "D:\\AI\\Brand_Product_Images\\Insight Cosmetics",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Mars Cosmetics",
+      "folder": "D:\\AI\\Brand_Product_Images\\Mars Cosmetics",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Renee Cosmetics",
+      "folder": "D:\\AI\\Brand_Product_Images\\Renee Cosmetics",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Faces Canada",
+      "folder": "D:\\AI\\Brand_Product_Images\\Faces Canada",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Minimalist",
+      "folder": "D:\\AI\\Brand_Product_Images\\Minimalist",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "The Derma Co",
+      "folder": "D:\\AI\\Brand_Product_Images\\The Derma Co",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Dot & Key",
+      "folder": "D:\\AI\\Brand_Product_Images\\Dot & Key",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Aqualogica",
+      "folder": "D:\\AI\\Brand_Product_Images\\Aqualogica",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Pilgrim",
+      "folder": "D:\\AI\\Brand_Product_Images\\Pilgrim",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Foxtale",
+      "folder": "D:\\AI\\Brand_Product_Images\\Foxtale",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Deconstruct",
+      "folder": "D:\\AI\\Brand_Product_Images\\Deconstruct",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Streax",
+      "folder": "D:\\AI\\Brand_Product_Images\\Streax",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Wild Stone",
+      "folder": "D:\\AI\\Brand_Product_Images\\Wild Stone",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Bella Vita",
+      "folder": "D:\\AI\\Brand_Product_Images\\Bella Vita",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Indulekha",
+      "folder": "D:\\AI\\Brand_Product_Images\\Indulekha",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Parachute",
+      "folder": "D:\\AI\\Brand_Product_Images\\Parachute",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Livon",
+      "folder": "D:\\AI\\Brand_Product_Images\\Livon",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Bajaj Almond Drops",
+      "folder": "D:\\AI\\Brand_Product_Images\\Bajaj Almond Drops",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Nihar Naturals",
+      "folder": "D:\\AI\\Brand_Product_Images\\Nihar Naturals",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Navratna",
+      "folder": "D:\\AI\\Brand_Product_Images\\Navratna",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Kesh King",
+      "folder": "D:\\AI\\Brand_Product_Images\\Kesh King",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Meera",
+      "folder": "D:\\AI\\Brand_Product_Images\\Meera",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Trichup",
+      "folder": "D:\\AI\\Brand_Product_Images\\Trichup",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Sesa",
+      "folder": "D:\\AI\\Brand_Product_Images\\Sesa",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Indus Valley",
+      "folder": "D:\\AI\\Brand_Product_Images\\Indus Valley",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Vedix",
+      "folder": "D:\\AI\\Brand_Product_Images\\Vedix",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Arata",
+      "folder": "D:\\AI\\Brand_Product_Images\\Arata",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Bare Anatomy",
+      "folder": "D:\\AI\\Brand_Product_Images\\Bare Anatomy",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "True Frog",
+      "folder": "D:\\AI\\Brand_Product_Images\\True Frog",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Fix My Curls",
+      "folder": "D:\\AI\\Brand_Product_Images\\Fix My Curls",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Anveya",
+      "folder": "D:\\AI\\Brand_Product_Images\\Anveya",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "St.Botanica",
+      "folder": "D:\\AI\\Brand_Product_Images\\St.Botanica",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "The Ayurveda Co. (T.A.C.)",
+      "folder": "D:\\AI\\Brand_Product_Images\\The Ayurveda Co. (T.A.C.)",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "RAS Luxury Oils",
+      "folder": "D:\\AI\\Brand_Product_Images\\RAS Luxury Oils",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Juicy Chemistry",
+      "folder": "D:\\AI\\Brand_Product_Images\\Juicy Chemistry",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Soulflower",
+      "folder": "D:\\AI\\Brand_Product_Images\\Soulflower",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "brand": "Vilvah",
+      "folder": "D:\\AI\\Brand_Product_Images\\Vilvah",
+      "count": 5,
+      "status": "ok"
+    }
+  ]
+}
